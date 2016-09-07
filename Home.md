@@ -1,3 +1,3 @@
-Welcome to the Legal-Attest-Letter-Generator-TW wiki!
+# Legal Attest Letter Generator - Taiwan: Wiki #
 
-1. How To Start
+1. [How To Start](./howToStart/howToStart.md)
