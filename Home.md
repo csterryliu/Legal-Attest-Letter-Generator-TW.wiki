@@ -1,3 +1,3 @@
 # Legal Attest Letter Generator - Taiwan: Wiki #
 
-1. [事前準備 Prerequisite](./wiki/事前準備)
+1. [事前準備 Prerequisite](./事前準備)
